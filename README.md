@@ -2,8 +2,6 @@
 
 Generate dynamic lyric music videos from any audio file — fully automated with AI.
 
-https://github.com/user-attachments/assets/placeholder
-
 ## How It Works
 
 ```
